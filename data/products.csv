@@ -1,0 +1,501 @@
+product_id,product_name
+1,Tata Salt 1kg
+2,Apple iPhone 14
+3,Sony WH-1000XM5 Headphones
+4,Samsung Galaxy S21
+5,Organic Basmati Rice 5kg
+6,Tata Salt 1kg
+7,Adidas Running Shoes
+8,Dell Inspiron Laptop
+9,Apple iPhone 14
+10,Aashirvaad Atta 10kg
+11,Tata Salt 1kg
+12,Nike Airmax Shoes
+13,Tata Salt 1kg
+14,Sony WH-1000XM5 Headphones
+15,Levi's Blue Jeans
+16,Aashirvaad Atta 10kg
+17,Nike Air Max Shoes
+18,Adidas Running Shoes
+19,Apple iPhone 14
+20,Adidas Running Shoes
+21,Samsung Galaxy S21
+22,Dell Inspiron Laptop
+23,Organic Basmati Rice 5kg
+24,Basmathi Rice 5kg
+25,Organic Basmati Rice 5kg
+26,Sony WH-1000XM5 Headphones
+27,Basmathi Rice 5kg
+28,Aashirvaad Atta 10kg
+29,Nike Airmax Shoes
+30,Tata Salt 1kg
+31,Tata Salt 1kg
+32,Aashirvaad Atta 10kg
+33,Apple iPhone 14
+34,Apple iPhone 14
+35,Adidas Running Shoes
+36,Nike Airmax Shoes
+37,Samsung Galaxy S21
+38,Apple iPhone 14 Pro
+39,Samzung Galaxy S21
+40,Apple iPhone 14
+41,Nike Air Max Shoes
+42,Basmathi Rice 5kg
+43,Samzung Galaxy S21
+44,Samsung Galaxy S21
+45,Samsung Galaxy S21
+46,Levi's Blue Jeans
+47,Dell Inspiron Laptop
+48,Samzung Galaxy S21
+49,Samsung Galaxy S21
+50,Basmathi Rice 5kg
+51,Dell Inspiron Laptop
+52,Nike Air Max Shoes
+53,Basmathi Rice 5kg
+54,Tata Salt 1kg
+55,Levi's Blue Jeans
+56,Adidas Running Shoes
+57,Apple iPhone 14
+58,Apple iPhone 14 Pro
+59,Apple iPhone 14 Pro
+60,Tata Salt 1kg
+61,Sony WH-1000XM5 Headphones
+62,Tata Salt 1kg
+63,Adidas Running Shoes
+64,Organic Basmati Rice 5kg
+65,Dell Inspiron Laptop
+66,Nike Airmax Shoes
+67,Nike Air Max Shoes
+68,Adidas Running Shoes
+69,Nike Air Max Shoes
+70,Samsung Galaxy S21
+71,Organic Basmati Rice 5kg
+72,Tata Salt 1kg
+73,Aashirvaad Atta 10kg
+74,Aashirvaad Atta 10kg
+75,Aashirvaad Atta 10kg
+76,Adidas Running Shoes
+77,Samzung Galaxy S21
+78,Levi's Blue Jeans
+79,Adidas Running Shoes
+80,Samzung Galaxy S21
+81,Organic Basmati Rice 5kg
+82,Tata Salt 1kg
+83,Samzung Galaxy S21
+84,Sony WH-1000XM5 Headphones
+85,Dell Inspiron Laptop
+86,Aashirvaad Atta 10kg
+87,Samsung Galaxy S21
+88,Levi's Blue Jeans
+89,Samzung Galaxy S21
+90,Samsung Galaxy S21
+91,Basmathi Rice 5kg
+92,Organic Basmati Rice 5kg
+93,Dell Inspiron Laptop
+94,Levi's Blue Jeans
+95,Dell Inspiron Laptop
+96,Levi's Blue Jeans
+97,Samzung Galaxy S21
+98,Samzung Galaxy S21
+99,Samsung Galaxy S21
+100,Apple iPhone 14 Pro
+101,Levi's Blue Jeans
+102,Organic Basmati Rice 5kg
+103,Aashirvaad Atta 10kg
+104,Adidas Running Shoes
+105,Organic Basmati Rice 5kg
+106,Basmathi Rice 5kg
+107,Organic Basmati Rice 5kg
+108,Samzung Galaxy S21
+109,Samsung Galaxy S21
+110,Dell Inspiron Laptop
+111,Dell Inspiron Laptop
+112,Samzung Galaxy S21
+113,Organic Basmati Rice 5kg
+114,Levi's Blue Jeans
+115,Sony WH-1000XM5 Headphones
+116,Apple iPhone 14 Pro
+117,Sony WH-1000XM5 Headphones
+118,Organic Basmati Rice 5kg
+119,Organic Basmati Rice 5kg
+120,Sony WH-1000XM5 Headphones
+121,Levi's Blue Jeans
+122,Levi's Blue Jeans
+123,Nike Airmax Shoes
+124,Apple iPhone 14
+125,Nike Air Max Shoes
+126,Nike Airmax Shoes
+127,Organic Basmati Rice 5kg
+128,Dell Inspiron Laptop
+129,Apple iPhone 14
+130,Levi's Blue Jeans
+131,Adidas Running Shoes
+132,Samzung Galaxy S21
+133,Apple iPhone 14
+134,Sony WH-1000XM5 Headphones
+135,Samzung Galaxy S21
+136,Nike Air Max Shoes
+137,Organic Basmati Rice 5kg
+138,Nike Airmax Shoes
+139,Apple iPhone 14 Pro
+140,Samzung Galaxy S21
+141,Nike Air Max Shoes
+142,Basmathi Rice 5kg
+143,Levi's Blue Jeans
+144,Apple iPhone 14
+145,Aashirvaad Atta 10kg
+146,Sony WH-1000XM5 Headphones
+147,Nike Airmax Shoes
+148,Levi's Blue Jeans
+149,Samsung Galaxy S21
+150,Nike Airmax Shoes
+151,Apple iPhone 14
+152,Samzung Galaxy S21
+153,Nike Airmax Shoes
+154,Samzung Galaxy S21
+155,Aashirvaad Atta 10kg
+156,Adidas Running Shoes
+157,Organic Basmati Rice 5kg
+158,Adidas Running Shoes
+159,Organic Basmati Rice 5kg
+160,Apple iPhone 14
+161,Organic Basmati Rice 5kg
+162,Samzung Galaxy S21
+163,Dell Inspiron Laptop
+164,Nike Airmax Shoes
+165,Levi's Blue Jeans
+166,Nike Air Max Shoes
+167,Organic Basmati Rice 5kg
+168,Tata Salt 1kg
+169,Samzung Galaxy S21
+170,Dell Inspiron Laptop
+171,Nike Air Max Shoes
+172,Nike Air Max Shoes
+173,Aashirvaad Atta 10kg
+174,Dell Inspiron Laptop
+175,Basmathi Rice 5kg
+176,Tata Salt 1kg
+177,Dell Inspiron Laptop
+178,Apple iPhone 14 Pro
+179,Sony WH-1000XM5 Headphones
+180,Organic Basmati Rice 5kg
+181,Tata Salt 1kg
+182,Dell Inspiron Laptop
+183,Adidas Running Shoes
+184,Aashirvaad Atta 10kg
+185,Levi's Blue Jeans
+186,Samzung Galaxy S21
+187,Adidas Running Shoes
+188,Dell Inspiron Laptop
+189,Samzung Galaxy S21
+190,Tata Salt 1kg
+191,Dell Inspiron Laptop
+192,Adidas Running Shoes
+193,Adidas Running Shoes
+194,Adidas Running Shoes
+195,Tata Salt 1kg
+196,Organic Basmati Rice 5kg
+197,Basmathi Rice 5kg
+198,Levi's Blue Jeans
+199,Dell Inspiron Laptop
+200,Levi's Blue Jeans
+201,Basmathi Rice 5kg
+202,Nike Airmax Shoes
+203,Tata Salt 1kg
+204,Samzung Galaxy S21
+205,Adidas Running Shoes
+206,Adidas Running Shoes
+207,Dell Inspiron Laptop
+208,Apple iPhone 14
+209,Nike Airmax Shoes
+210,Organic Basmati Rice 5kg
+211,Apple iPhone 14
+212,Nike Airmax Shoes
+213,Tata Salt 1kg
+214,Basmathi Rice 5kg
+215,Apple iPhone 14
+216,Nike Airmax Shoes
+217,Nike Air Max Shoes
+218,Apple iPhone 14
+219,Aashirvaad Atta 10kg
+220,Apple iPhone 14 Pro
+221,Samzung Galaxy S21
+222,Aashirvaad Atta 10kg
+223,Nike Air Max Shoes
+224,Dell Inspiron Laptop
+225,Apple iPhone 14 Pro
+226,Nike Airmax Shoes
+227,Nike Air Max Shoes
+228,Samsung Galaxy S21
+229,Aashirvaad Atta 10kg
+230,Aashirvaad Atta 10kg
+231,Tata Salt 1kg
+232,Samzung Galaxy S21
+233,Adidas Running Shoes
+234,Apple iPhone 14
+235,Sony WH-1000XM5 Headphones
+236,Adidas Running Shoes
+237,Aashirvaad Atta 10kg
+238,Apple iPhone 14
+239,Apple iPhone 14 Pro
+240,Sony WH-1000XM5 Headphones
+241,Samzung Galaxy S21
+242,Samsung Galaxy S21
+243,Tata Salt 1kg
+244,Sony WH-1000XM5 Headphones
+245,Levi's Blue Jeans
+246,Levi's Blue Jeans
+247,Basmathi Rice 5kg
+248,Organic Basmati Rice 5kg
+249,Aashirvaad Atta 10kg
+250,Organic Basmati Rice 5kg
+251,Adidas Running Shoes
+252,Adidas Running Shoes
+253,Samzung Galaxy S21
+254,Organic Basmati Rice 5kg
+255,Samsung Galaxy S21
+256,Apple iPhone 14
+257,Aashirvaad Atta 10kg
+258,Organic Basmati Rice 5kg
+259,Tata Salt 1kg
+260,Organic Basmati Rice 5kg
+261,Nike Airmax Shoes
+262,Basmathi Rice 5kg
+263,Apple iPhone 14 Pro
+264,Nike Air Max Shoes
+265,Basmathi Rice 5kg
+266,Levi's Blue Jeans
+267,Organic Basmati Rice 5kg
+268,Apple iPhone 14
+269,Samzung Galaxy S21
+270,Levi's Blue Jeans
+271,Organic Basmati Rice 5kg
+272,Samsung Galaxy S21
+273,Nike Airmax Shoes
+274,Levi's Blue Jeans
+275,Levi's Blue Jeans
+276,Apple iPhone 14 Pro
+277,Nike Airmax Shoes
+278,Tata Salt 1kg
+279,Aashirvaad Atta 10kg
+280,Nike Air Max Shoes
+281,Nike Airmax Shoes
+282,Apple iPhone 14 Pro
+283,Apple iPhone 14
+284,Organic Basmati Rice 5kg
+285,Tata Salt 1kg
+286,Nike Air Max Shoes
+287,Samzung Galaxy S21
+288,Apple iPhone 14
+289,Dell Inspiron Laptop
+290,Sony WH-1000XM5 Headphones
+291,Samzung Galaxy S21
+292,Apple iPhone 14 Pro
+293,Basmathi Rice 5kg
+294,Apple iPhone 14
+295,Samsung Galaxy S21
+296,Organic Basmati Rice 5kg
+297,Tata Salt 1kg
+298,Apple iPhone 14
+299,Basmathi Rice 5kg
+300,Sony WH-1000XM5 Headphones
+301,Organic Basmati Rice 5kg
+302,Tata Salt 1kg
+303,Samzung Galaxy S21
+304,Apple iPhone 14 Pro
+305,Nike Air Max Shoes
+306,Nike Airmax Shoes
+307,Samzung Galaxy S21
+308,Organic Basmati Rice 5kg
+309,Levi's Blue Jeans
+310,Apple iPhone 14 Pro
+311,Sony WH-1000XM5 Headphones
+312,Samzung Galaxy S21
+313,Tata Salt 1kg
+314,Apple iPhone 14
+315,Apple iPhone 14 Pro
+316,Samsung Galaxy S21
+317,Samzung Galaxy S21
+318,Sony WH-1000XM5 Headphones
+319,Adidas Running Shoes
+320,Levi's Blue Jeans
+321,Samsung Galaxy S21
+322,Samsung Galaxy S21
+323,Samsung Galaxy S21
+324,Sony WH-1000XM5 Headphones
+325,Aashirvaad Atta 10kg
+326,Levi's Blue Jeans
+327,Levi's Blue Jeans
+328,Apple iPhone 14 Pro
+329,Aashirvaad Atta 10kg
+330,Apple iPhone 14 Pro
+331,Apple iPhone 14 Pro
+332,Basmathi Rice 5kg
+333,Nike Air Max Shoes
+334,Apple iPhone 14 Pro
+335,Samzung Galaxy S21
+336,Sony WH-1000XM5 Headphones
+337,Basmathi Rice 5kg
+338,Aashirvaad Atta 10kg
+339,Organic Basmati Rice 5kg
+340,Nike Airmax Shoes
+341,Organic Basmati Rice 5kg
+342,Aashirvaad Atta 10kg
+343,Organic Basmati Rice 5kg
+344,Adidas Running Shoes
+345,Apple iPhone 14 Pro
+346,Samzung Galaxy S21
+347,Apple iPhone 14
+348,Tata Salt 1kg
+349,Adidas Running Shoes
+350,Aashirvaad Atta 10kg
+351,Dell Inspiron Laptop
+352,Sony WH-1000XM5 Headphones
+353,Apple iPhone 14
+354,Apple iPhone 14
+355,Nike Airmax Shoes
+356,Nike Air Max Shoes
+357,Samzung Galaxy S21
+358,Aashirvaad Atta 10kg
+359,Nike Air Max Shoes
+360,Adidas Running Shoes
+361,Aashirvaad Atta 10kg
+362,Nike Air Max Shoes
+363,Samzung Galaxy S21
+364,Dell Inspiron Laptop
+365,Apple iPhone 14
+366,Adidas Running Shoes
+367,Apple iPhone 14
+368,Sony WH-1000XM5 Headphones
+369,Nike Air Max Shoes
+370,Aashirvaad Atta 10kg
+371,Tata Salt 1kg
+372,Adidas Running Shoes
+373,Organic Basmati Rice 5kg
+374,Samzung Galaxy S21
+375,Aashirvaad Atta 10kg
+376,Adidas Running Shoes
+377,Adidas Running Shoes
+378,Nike Air Max Shoes
+379,Aashirvaad Atta 10kg
+380,Nike Air Max Shoes
+381,Apple iPhone 14
+382,Apple iPhone 14 Pro
+383,Levi's Blue Jeans
+384,Organic Basmati Rice 5kg
+385,Levi's Blue Jeans
+386,Tata Salt 1kg
+387,Adidas Running Shoes
+388,Samsung Galaxy S21
+389,Apple iPhone 14 Pro
+390,Adidas Running Shoes
+391,Aashirvaad Atta 10kg
+392,Nike Airmax Shoes
+393,Nike Air Max Shoes
+394,Sony WH-1000XM5 Headphones
+395,Aashirvaad Atta 10kg
+396,Apple iPhone 14
+397,Aashirvaad Atta 10kg
+398,Organic Basmati Rice 5kg
+399,Basmathi Rice 5kg
+400,Dell Inspiron Laptop
+401,Apple iPhone 14 Pro
+402,Aashirvaad Atta 10kg
+403,Samsung Galaxy S21
+404,Adidas Running Shoes
+405,Samsung Galaxy S21
+406,Nike Airmax Shoes
+407,Aashirvaad Atta 10kg
+408,Samsung Galaxy S21
+409,Samsung Galaxy S21
+410,Samzung Galaxy S21
+411,Nike Air Max Shoes
+412,Samzung Galaxy S21
+413,Samsung Galaxy S21
+414,Samsung Galaxy S21
+415,Apple iPhone 14 Pro
+416,Sony WH-1000XM5 Headphones
+417,Nike Airmax Shoes
+418,Apple iPhone 14
+419,Adidas Running Shoes
+420,Samsung Galaxy S21
+421,Tata Salt 1kg
+422,Sony WH-1000XM5 Headphones
+423,Organic Basmati Rice 5kg
+424,Levi's Blue Jeans
+425,Adidas Running Shoes
+426,Apple iPhone 14 Pro
+427,Apple iPhone 14
+428,Tata Salt 1kg
+429,Nike Airmax Shoes
+430,Dell Inspiron Laptop
+431,Adidas Running Shoes
+432,Apple iPhone 14 Pro
+433,Tata Salt 1kg
+434,Sony WH-1000XM5 Headphones
+435,Sony WH-1000XM5 Headphones
+436,Basmathi Rice 5kg
+437,Samsung Galaxy S21
+438,Samzung Galaxy S21
+439,Sony WH-1000XM5 Headphones
+440,Basmathi Rice 5kg
+441,Apple iPhone 14
+442,Adidas Running Shoes
+443,Tata Salt 1kg
+444,Tata Salt 1kg
+445,Aashirvaad Atta 10kg
+446,Basmathi Rice 5kg
+447,Adidas Running Shoes
+448,Nike Air Max Shoes
+449,Adidas Running Shoes
+450,Adidas Running Shoes
+451,Basmathi Rice 5kg
+452,Dell Inspiron Laptop
+453,Samzung Galaxy S21
+454,Dell Inspiron Laptop
+455,Tata Salt 1kg
+456,Nike Airmax Shoes
+457,Samzung Galaxy S21
+458,Basmathi Rice 5kg
+459,Basmathi Rice 5kg
+460,Basmathi Rice 5kg
+461,Basmathi Rice 5kg
+462,Samsung Galaxy S21
+463,Adidas Running Shoes
+464,Sony WH-1000XM5 Headphones
+465,Samsung Galaxy S21
+466,Nike Air Max Shoes
+467,Levi's Blue Jeans
+468,Basmathi Rice 5kg
+469,Organic Basmati Rice 5kg
+470,Tata Salt 1kg
+471,Samzung Galaxy S21
+472,Apple iPhone 14
+473,Nike Air Max Shoes
+474,Nike Air Max Shoes
+475,Dell Inspiron Laptop
+476,Organic Basmati Rice 5kg
+477,Levi's Blue Jeans
+478,Sony WH-1000XM5 Headphones
+479,Nike Air Max Shoes
+480,Tata Salt 1kg
+481,Tata Salt 1kg
+482,Nike Airmax Shoes
+483,Adidas Running Shoes
+484,Sony WH-1000XM5 Headphones
+485,Samsung Galaxy S21
+486,Samsung Galaxy S21
+487,Samsung Galaxy S21
+488,Nike Air Max Shoes
+489,Basmathi Rice 5kg
+490,Apple iPhone 14 Pro
+491,Samsung Galaxy S21
+492,Nike Airmax Shoes
+493,Samsung Galaxy S21
+494,Apple iPhone 14 Pro
+495,Apple iPhone 14
+496,Aashirvaad Atta 10kg
+497,Nike Airmax Shoes
+498,Nike Air Max Shoes
+499,Nike Air Max Shoes
+500,Basmathi Rice 5kg
